@@ -5,7 +5,7 @@ import Img from "@/components/Img";
 import BookButton from "@/components/BookButton";
 import CallButton from "@/components/CallButton";
 import Peek from "@/components/Peek";
-import { Kick, Stars, PackageCard, Reviews, FAQ, CTA, Policies } from "@/components/sections";
+import { Kick, Stars, PackageCard, Reviews, FAQ, CTA, Policies, PeekButtons } from "@/components/sections";
 import { cities, site, packages, faqs } from "@/data/site";
 import cityContent from "@/data/cities-content.json";
 import landmarkPhotos from "@/data/landmark-photos.json";
@@ -57,7 +57,7 @@ export default async function Page({ params }: { params: Promise<{ city: string 
           <p className="m-0 inline-flex items-center gap-2 font-display font-bold uppercase tracking-[0.12em] text-[12px] text-navy bg-orange border-3 border-navy rounded-full px-4 py-2">Cats only · mobile · {where}</p>
           <h1 className="disp text-cream text-[40px] md:text-[60px] m-0 [text-shadow:4px_4px_0_#0F3A52]">Cat grooming in your {c.name} driveway.</h1>
           <p className="m-0 text-[18px] md:text-[20px] leading-relaxed max-w-[600px]">The Here Kitty van parks at your home in {where} and Amy grooms your cat inside it, one-on-one. No carrier ride across town, no dogs, no lobby.</p>
-          <div className="flex flex-wrap gap-3 mt-2"><BookButton placement={p("hero")} variant="orange" /><CallButton placement={p("hero")} /></div>
+          <PeekButtons delay={1.4}><BookButton placement={p("hero")} variant="orange" /><CallButton placement={p("hero")} /></PeekButtons>
           <p className="m-0 font-bold flex items-center gap-2"><Stars /> {site.google.rating.toFixed(1)} on Google · {site.google.reviewCount} reviews</p>
         </div>
         <Peek once delay={0.5} className="right-6 md:right-[10%] bottom-0 w-[150px] h-[84px]" label={`Here Kitty cat peeking up in ${c.name}`} />

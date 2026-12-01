@@ -20,6 +20,16 @@ export function Icon({ name }: { name: string }) {
   return <svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round">{icons[name]}</svg>;
 }
 
+/* ---------- button row with a cat peeking from behind the first button ---------- */
+export function PeekButtons({ children, delay = 1.2, dur = 8 }: { children: React.ReactNode; delay?: number; dur?: number }) {
+  return (
+    <div className="relative inline-flex flex-wrap gap-3 pt-10">
+      <Peek delay={delay} dur={dur} className="left-6 bottom-[42px] w-[96px] h-[54px] z-0" label="Here Kitty cat peeking from behind the button" />
+      <div className="relative z-10 flex flex-wrap gap-3">{children}</div>
+    </div>
+  );
+}
+
 /* ---------- hero with the van video ---------- */
 export function Hero({ kick, title, blurb, placement, video = true }: { kick: string; title: React.ReactNode; blurb: string; placement: string; video?: boolean }) {
   return (
@@ -29,10 +39,10 @@ export function Hero({ kick, title, blurb, placement, video = true }: { kick: st
           <p className="rise d1 m-0 mb-4 inline-flex items-center gap-2 font-display font-bold uppercase tracking-[0.12em] text-[12px] text-navy bg-orange border-3 border-navy rounded-full px-4 py-2"><Icon name="van" />{kick}</p>
           <h1 className="rise d2 disp text-cream text-[44px] md:text-[64px] m-0 mb-5 [text-shadow:4px_4px_0_#0F3A52]">{title}</h1>
           <p className="rise d3 m-0 mb-7 text-[18px] md:text-[20px] leading-relaxed text-cream max-w-[540px]">{blurb}</p>
-          <div className="rise d3 flex flex-wrap gap-3">
+          <div className="rise d3"><PeekButtons delay={1.4}>
             <BookButton placement={placement} variant="orange" />
             <CallButton placement={placement} />
-          </div>
+          </PeekButtons></div>
           <p className="rise d3 m-0 mt-6 font-bold text-cream flex items-center gap-2"><Stars /> {site.google.rating.toFixed(1)} on Google · {site.google.reviewCount} reviews</p>
         </div>
         <div className="flex flex-col">
@@ -179,10 +189,9 @@ export function FAQ({ items, title = "Quick questions" }: { items: { q: string; 
 export function CTA({ title, blurb, placement }: { title: React.ReactNode; blurb: string; placement: string }) {
   return (
     <section className="relative bg-orange band py-14 md:py-20 overflow-hidden">
-      <Peek dur={9} delay={1.1} className="right-8 md:right-24 bottom-0 w-[110px] h-[62px]" label="Here Kitty cat peeking up from the bottom edge" />
       <div className="wrap flex flex-col md:flex-row md:items-center justify-between gap-6">
         <div><h2 className="disp text-[32px] md:text-[42px] m-0 mb-2">{title}</h2><p className="m-0 text-[17px] max-w-[560px]">{blurb}</p></div>
-        <div className="flex gap-3 flex-wrap shrink-0"><BookButton placement={placement} /><CallButton placement={placement} /></div>
+        <div className="shrink-0"><PeekButtons delay={0.8} dur={9}><BookButton placement={placement} /><CallButton placement={placement} /></PeekButtons></div>
       </div>
     </section>
   );
