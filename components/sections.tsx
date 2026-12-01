@@ -24,7 +24,7 @@ export function Icon({ name }: { name: string }) {
 export function PeekButtons({ children, delay = 1.2, dur = 8 }: { children: React.ReactNode; delay?: number; dur?: number }) {
   return (
     <div className="relative inline-flex flex-wrap gap-3 pt-10">
-      <Peek delay={delay} dur={dur} className="left-6 bottom-[42px] w-[96px] h-[54px] z-0" label="Here Kitty cat peeking from behind the button" />
+      <Peek delay={delay} dur={dur} className="left-6 top-0 w-[96px] h-[54px] z-0" label="Here Kitty cat peeking from behind the button" />
       <div className="relative z-10 flex flex-wrap gap-3">{children}</div>
     </div>
   );
@@ -137,7 +137,8 @@ export function Reviews({ title, limit = 3 }: { title: React.ReactNode; limit?: 
       <div className="grid md:grid-cols-3 gap-6 pt-14">
         {reviews.slice(0, limit).map((r, i) => (
           <figure key={r.name} className="card p-6 m-0 flex flex-col gap-3 relative">
-            {i === 1 && <Peek once delay={0.3} className="right-5 bottom-full w-[120px] h-[68px]" label="Here Kitty cat peeking over a review" />}
+            {i === 0 && <Peek once delay={0.3} className="right-5 bottom-full w-[120px] h-[68px] md:hidden" label="Here Kitty cat peeking over a review" />}
+            {i === 1 && <Peek once delay={0.3} className="right-5 bottom-full w-[120px] h-[68px] hidden md:block" label="Here Kitty cat peeking over a review" />}
             <Stars />
             <blockquote className="m-0 text-[16px] leading-relaxed">&ldquo;{r.text}&rdquo;</blockquote>
             <figcaption className="font-bold text-[14px] mt-auto">{r.name} · Google{r.when && <span className="font-normal text-ink-soft"> · {r.when}</span>}</figcaption>

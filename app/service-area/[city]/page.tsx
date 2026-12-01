@@ -102,7 +102,7 @@ export default async function Page({ params }: { params: Promise<{ city: string 
         ...faqs.filter((f) => !f.a.startsWith("TODO")).slice(0, 3),
       ]} />
 
-      <CTA title={`Book a ${c.name} visit.`} blurb="Pick a package and a day; we text your 3-hour arrival window once the route is set." placement={p("final")} />
+      <CTA title={`Book your ${c.name} visit.`} blurb="Pick a package and a day; we text your 3-hour arrival window once the route is set." placement={p("final")} />
 
       <section className="wrap py-10 text-[14px]">
         <p className="m-0 mb-2 font-bold text-navy">Also serving</p>

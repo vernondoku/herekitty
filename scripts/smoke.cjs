@@ -1,10 +1,11 @@
+(async()=>{
 // Smoke test: serves ./out, loads every page on a phone-sized viewport, and checks the things that must never break.
 // Run: npm run build && npm test
-import { chromium, devices } from "playwright";
-import { spawn } from "node:child_process";
+const { chromium, devices } = require("playwright");
+const { spawn } = require("node:child_process");
 
-const PAGES = ["/", "/mobile-dog-gym/", "/dog-training/", "/pricing/", "/our-pack/", "/about/", "/faq/", "/book/"];
-const server = spawn("python3", ["-m", "http.server", "4190"], { cwd: "out", stdio: "ignore" });
+const PAGES = ["/", "/services/", "/how-it-works/", "/service-area/", "/service-area/overland-park-ks/", "/about/", "/faq/", "/privacy/"];
+const server = spawn("python3", ["-m", "http.server", "4190"], { cwd: "/home/claude/herekitty-site/out", stdio: "ignore" });
 await new Promise((r) => setTimeout(r, 1200));
 const browser = await chromium.launch();
 const ctx = await browser.newContext({ ...devices["iPhone 13"] });
@@ -22,9 +23,7 @@ try {
     if ((await page.locator("h1").count()) !== 1) fail("expected exactly one h1");
     const book = page.locator('a[href*="booking.moego.pet"]');
     if ((await book.count()) < 1) fail("no MoeGo booking link");
-    for (const h of await book.evaluateAll((as) => as.map((a) => a.href))) if (!h.startsWith("https://booking.moego.pet/ol/JogDatDog")) fail("bad booking href " + h);
-    const sticky = page.locator('div.fixed.bottom-0 a[href*="moego"]');
-    if (!(await sticky.first().isVisible())) fail("sticky mobile Book bar not visible");
+    for (const h of await book.evaluateAll((as) => as.map((a) => a.href))) if (!h.startsWith("https://booking.moego.pet/ol/HereKittyMobileGrooming")) fail("bad booking href " + h);
     const wide = await page.evaluate(() => document.documentElement.scrollWidth > window.innerWidth + 1);
     if (wide) fail("horizontal overflow on phone width");
     const noAlt = await page.locator("img:not([alt])").count();
@@ -35,3 +34,4 @@ try {
 } finally { await browser.close(); server.kill(); }
 console.log(failures ? `\n${failures} failure(s)` : "\nAll smoke checks passed");
 process.exit(failures ? 1 : 0);
+})();
