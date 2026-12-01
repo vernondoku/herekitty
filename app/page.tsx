@@ -41,7 +41,7 @@ export default function Home() {
           <div>
             <h2 className="disp text-[32px] md:text-[40px] m-0 mb-3">Where the van goes</h2>
             <p className="m-0 mb-5 text-[17px] leading-relaxed">Kansas City metro, Missouri and Kansas sides — the same 33 cities as our sister service. Downtown KC is salon-only because of parking.</p>
-            <div className="flex flex-wrap gap-2">{chips.map((c) => <span key={c.slug} className="chip">{c.name}</span>)}<Link href="/service-area/" className="chip bg-orange no-underline">+ {cities.length - chips.length} more</Link></div>
+            <div className="flex flex-wrap gap-2">{chips.map((c) => <Link key={c.slug} href={`/service-area/${c.slug}/`} className="chip no-underline hover:bg-orange">{c.name}</Link>)}<Link href="/service-area/" className="chip bg-orange no-underline">+ {cities.length - chips.length} more</Link></div>
           </div>
           <div>
             <h2 className="disp text-[32px] md:text-[40px] m-0 mb-3">Good to know</h2>

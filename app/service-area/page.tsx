@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import { CTA, Kick } from "@/components/sections";
 import Peek from "@/components/Peek";
 import { cities, site } from "@/data/site";
@@ -18,7 +19,7 @@ export default function Page() {
         {[["Missouri", mo], ["Kansas", ks]].map(([label, list]) => (
           <div key={label as string}>
             <h2 className="disp text-[28px] m-0 mb-4">{label as string}</h2>
-            <div className="flex flex-wrap gap-2">{(list as typeof cities).map((c) => <span key={c.slug} className="chip">{c.name}</span>)}</div>
+            <div className="flex flex-wrap gap-2">{(list as typeof cities).map((c) => <Link key={c.slug} href={`/service-area/${c.slug}/`} className="chip no-underline hover:bg-orange">{c.name}</Link>)}</div>
           </div>
         ))}
       </section>

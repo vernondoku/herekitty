@@ -20,6 +20,7 @@ export default function Footer() {
           <div className="flex flex-col gap-1">
             {nav.map((n) => <Link key={n.href} href={n.href} className="text-cream no-underline hover:text-orange">{n.label}</Link>)}
             <Link href="/privacy/" className="text-cream no-underline hover:text-orange">Privacy</Link>
+            <Link href="/photo-credits/" className="text-cream no-underline hover:text-orange">Photo credits</Link>
           </div>
           <div className="flex flex-col gap-1">
             <a href={site.phoneHref} className="text-cream no-underline hover:text-orange">{site.phone}</a>
