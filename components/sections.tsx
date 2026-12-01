@@ -38,11 +38,12 @@ export function Hero({ kick, title, blurb, placement, video = true }: { kick: st
         <div className="relative h-[300px] md:h-[420px]">
           <div className="absolute inset-x-0 bottom-0 h-[260px] md:h-[380px] rounded-t-[28px] border-3 border-b-0 border-navy bg-cyan overflow-hidden">
             {video ? (
-              <video src="/media/van-arrives.mp4" poster="/media/van-arrives-poster.webp" autoPlay muted loop playsInline preload="metadata" aria-label="The Here Kitty van arriving at a home" className="block w-full h-full object-cover" />
+              <video src="/media/van-arrives.mp4" poster="/media/van-arrives-poster.webp" autoPlay muted loop playsInline preload="metadata" aria-label="The Here Kitty van pulling up" className="block w-full h-full object-cover" />
             ) : null}
           </div>
           <Peek delay={0.6} once className="left-6 md:left-10 top-[-8px] md:top-[-14px] w-[150px] h-[84px] md:w-[210px] md:h-[118px]" label="Here Kitty cat peeking over the video" />
         </div>
+        <p className="lg:col-start-2 m-0 -mt-8 lg:-mt-16 pb-6 text-[12px] text-cream/90">Pictured: our planned wrap. The van that pulls up today is white with the Pet Rinse Repeat logo.</p>
       </div>
     </section>
   );
