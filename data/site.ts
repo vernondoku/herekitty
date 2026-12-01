@@ -16,7 +16,7 @@ export const site = {
   // TODO(Vern): confirm which number is Here Kitty's. The old site showed three different ones.
   phone: "(816) 606-4951",
   phoneHref: "tel:+18166064951",
-  email: "meow@herekittygrooming.com", // TODO(Vern): confirm this inbox is live
+  email: "heykittykc@gmail.com", // TODO(Vern): confirm this inbox is live
   booking: "https://booking.moego.pet/ol/HereKittyMobileGrooming/landing",
   google: { rating: 5.0, reviewCount: 24, url: "https://share.google/UTOLs7JPMqYGKQRgG" },
   hours: "Sunday–Wednesday, 9:00 AM–5:30 PM",
