@@ -19,8 +19,8 @@ export const site = {
   email: "meow@herekittygrooming.com", // TODO(Vern): confirm this inbox is live
   booking: "https://booking.moego.pet/ol/HereKittyMobileGrooming/landing",
   google: { rating: 5.0, reviewCount: 24, url: "https://share.google/UTOLs7JPMqYGKQRgG" },
-  hours: "Monday–Sunday, 8:30 AM–5:30 PM",
-  hoursSchema: ["Mo-Su 08:30-17:30"],
+  hours: "Sunday–Wednesday, 9:00 AM–5:30 PM",
+  hoursSchema: ["Su-We 09:00-17:30"],
   social: {
     // TODO(Vern): real profile URLs — the old site linked to bare facebook.com / instagram.com
   } as Record<string, string>,
