@@ -44,7 +44,7 @@ export function Hero({ kick, title, blurb, placement, video = true }: { kick: st
             </div>
             <Peek delay={0.6} once className="left-6 md:left-10 top-[-8px] md:top-[-14px] w-[150px] h-[84px] md:w-[210px] md:h-[118px]" label="Here Kitty cat peeking over the video" />
           </div>
-          <p className="m-0 mt-2 pb-8 lg:pb-14 text-[12px] text-cream/90">Pictured: our planned wrap. The van that pulls up today is white with the Pet Rinse Repeat logo.</p>
+          
         </div>
       </div>
     </section>
