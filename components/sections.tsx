@@ -169,11 +169,11 @@ export function Policies({ compact }: { compact?: boolean }) {
 export function FAQ({ items, title = "Quick questions" }: { items: { q: string; a: string }[]; title?: React.ReactNode }) {
   const schema = { "@context": "https://schema.org", "@type": "FAQPage", mainEntity: items.map((i) => ({ "@type": "Question", name: i.q, acceptedAnswer: { "@type": "Answer", text: i.a } })) };
   return (
-    <section className="wrap py-14 md:py-20">
+    <section className="relative wrap py-14 md:py-20">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }} />
+      <Peek dur={8} delay={2} className="right-10 md:right-[14%] bottom-0 w-[130px] h-[72px]" label="Here Kitty cat peeking over the line" />
       <h2 className="disp text-[34px] md:text-[40px] m-0 mb-6">{title}</h2>
-      <div className="relative flex flex-col gap-3 max-w-[820px] pb-16">
-        <Peek dur={8} delay={2} className="right-6 bottom-0 w-[130px] h-[72px]" label="Here Kitty cat peeking up under the questions" />
+      <div className="flex flex-col gap-3 max-w-[820px]">
         {items.map((i) => (
           <details key={i.q} className="card bg-cream px-5 py-4 group">
             <summary className="font-bold cursor-pointer list-none flex justify-between gap-4 items-center">{i.q}<span aria-hidden="true" className="text-pink-dark text-[22px] group-open:rotate-45 transition-transform">+</span></summary>
