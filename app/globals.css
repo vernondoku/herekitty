@@ -1,0 +1,58 @@
+/* Self-hosted fonts (latin subsets). Poppins for headlines (rounded, friendly, matches the logo's weight), Inter for body. */
+@font-face { font-family: "Poppins"; font-style: normal; font-weight: 500; font-display: swap; src: url(/fonts/poppins-500-latin.woff2) format("woff2"); }
+@font-face { font-family: "Poppins"; font-style: normal; font-weight: 700; font-display: swap; src: url(/fonts/poppins-700-latin.woff2) format("woff2"); }
+@font-face { font-family: "Inter"; font-style: normal; font-weight: 400; font-display: swap; src: url(/fonts/inter-400-latin.woff2) format("woff2"); }
+@font-face { font-family: "Inter"; font-style: normal; font-weight: 600; font-display: swap; src: url(/fonts/inter-600-latin.woff2) format("woff2"); }
+@font-face { font-family: "Inter"; font-style: normal; font-weight: 700; font-display: swap; src: url(/fonts/inter-700-latin.woff2) format("woff2"); }
+@font-face { font-family: "Poppins Fallback"; font-weight: 100 900; src: local("Arial"), local("Liberation Sans"); size-adjust: 112%; ascent-override: 93%; descent-override: 31%; line-gap-override: 0%; }
+@font-face { font-family: "Inter Fallback"; font-weight: 100 900; src: local("Arial"), local("Liberation Sans"); size-adjust: 107%; ascent-override: 90%; descent-override: 22%; line-gap-override: 0%; }
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html { scroll-behavior: smooth; }
+  body { @apply bg-cream text-ink font-sans antialiased overflow-x-hidden; }
+  main { @apply overflow-x-hidden; }
+  ::selection { background: #B8338A; color: #fff; }
+  h1, h2, h3 { @apply text-navy; }
+}
+
+@layer components {
+  .disp { @apply font-display font-bold leading-[1.04] tracking-[-0.01em] text-navy; }
+  .kick { @apply font-display font-bold uppercase tracking-[0.14em] text-[12px] text-pink-dark; }
+  .wrap { @apply max-w-wrap mx-auto px-5 md:px-10; }
+  /* Sticker-style buttons: thick navy outline + hard offset shadow, like the logo's outline. */
+  .btn { @apply inline-flex items-center justify-center gap-2 min-h-[50px] px-6 rounded-full font-display font-bold text-[16px] no-underline border-3 border-navy shadow-popSm cursor-pointer transition-transform duration-150 hover:-translate-y-0.5 hover:shadow-pop active:translate-y-0 active:shadow-none; }
+  .btn-pink { @apply bg-pink-deep text-white; }
+  .btn-orange { @apply bg-orange text-navy; }
+  .btn-cream { @apply bg-cream text-navy; }
+  .btn-navy { @apply bg-navy text-cream border-cream shadow-[3px_3px_0_#FFF8E5]; }
+  .btn-sm { @apply min-h-[42px] px-5 text-[14px]; }
+  .card { @apply bg-white rounded-[22px] border-3 border-navy; }
+  .chip { @apply inline-flex items-center rounded-full border-2 border-navy bg-cream px-3 py-1.5 text-[14px] font-bold text-navy; }
+  .band { @apply border-y-4 border-navy; }
+}
+
+/* ---------- Peekaboo ----------
+   .peek is a clipped window placed on an edge; .peek > .peek-img slides up (or in) inside it.
+   The Peek component adds .is-on once the window scrolls into view; before that the cat stays hidden. */
+.peek { position: absolute; overflow: hidden; pointer-events: none; }
+.peek-img { position: absolute; inset: 0; background-repeat: no-repeat; background-size: 100% auto; background-position: top center; transform: translateY(101%); will-change: transform; }
+.peek.is-on .peek-img { animation: peekUp var(--peek-dur, 7s) cubic-bezier(.34, 1.3, .64, 1) var(--peek-delay, 0s) infinite; }
+/* a side peek is just the same window rotated so "up" points left (the cat emerges from the right edge) */
+.peek.side { transform: rotate(-90deg); transform-origin: center; }
+.peek.once.is-on .peek-img { animation: peekUpOnce .9s cubic-bezier(.34, 1.3, .64, 1) var(--peek-delay, 0s) 1 forwards; }
+@keyframes peekUpOnce { from { transform: translateY(101%); } to { transform: translateY(0); } }
+@keyframes peekUp { 0%, 10% { transform: translateY(101%); } 24%, 74% { transform: translateY(0); } 86%, 100% { transform: translateY(101%); } }
+@media (prefers-reduced-motion: reduce) {
+  .peek .peek-img { animation: none !important; transform: none !important; }
+  .btn { transition: none; }
+}
+
+/* entrance motion */
+@keyframes rise { from { opacity: 0; transform: translateY(24px); } to { opacity: 1; transform: none; } }
+.rise { animation: rise .55s cubic-bezier(.2, .8, .2, 1) both; }
+.d1 { animation-delay: .05s } .d2 { animation-delay: .14s } .d3 { animation-delay: .24s }
+@media (prefers-reduced-motion: reduce) { .rise { animation: none !important; } }
