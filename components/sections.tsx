@@ -5,7 +5,7 @@ import Peek from "./Peek";
 import { site, packages, reviews, policies, type Pkg } from "@/data/site";
 
 /* ---------- small bits ---------- */
-export function Kick({ children }: { children: React.ReactNode }) { return <p className="kick m-0 mb-2">{children}</p>; }
+export function Kick({ children, light }: { children: React.ReactNode; light?: boolean }) { return <p className={`kick m-0 mb-2 ${light ? "text-orange" : ""}`}>{children}</p>; }
 export function Stars() { return <span aria-label="5 stars" className="text-orange tracking-[3px] text-[18px]">★★★★★</span>; }
 
 const icons: Record<string, React.ReactNode> = {
@@ -107,9 +107,9 @@ export function Packages({ title, blurb, limit, placement }: { title: React.Reac
 }
 
 /* ---------- steps on a cyan band with a peek over the top ---------- */
-export function Steps({ title, blurb, steps }: { title: React.ReactNode; blurb?: string; steps: { n: string; t: string; d: string }[] }) {
+export function Steps({ title, blurb, steps, flush }: { title: React.ReactNode; blurb?: string; steps: { n: string; t: string; d: string }[]; flush?: boolean }) {
   return (
-    <section className="relative bg-cyan band mt-16 md:mt-24 py-16 md:py-20">
+    <section className={`relative bg-cyan band py-16 md:py-20 ${flush ? "border-t-0" : "mt-16 md:mt-24"}`}>
       <Peek delay={0.2} className="left-1/2 -ml-[95px] top-[-104px] w-[190px] h-[106px]" label="Here Kitty cat peeking over the band" />
       <div className="wrap">
         <h2 className="disp text-[34px] md:text-[46px] m-0 mb-3 text-center">{title}</h2>

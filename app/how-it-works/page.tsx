@@ -1,5 +1,4 @@
 import type { Metadata } from "next";
-import Peek from "@/components/Peek";
 import { Steps, Policies, CTA, Kick, FAQ } from "@/components/sections";
 import { faqs } from "@/data/site";
 
@@ -8,8 +7,8 @@ export const metadata: Metadata = { title: "How Mobile Cat Grooming Works", desc
 export default function Page() {
   return (
     <>
-      <section className="relative overflow-hidden bg-cyan pt-14 md:pt-20 pb-6 border-b-4 border-navy"><Peek once delay={0.4} className="right-6 md:right-[12%] bottom-0 w-[140px] h-[78px]" label="Here Kitty cat peeking up from the header" /><div className="wrap"><Kick>How it works</Kick><h1 className="disp text-[40px] md:text-[56px] m-0">The salon parks outside.</h1><p className="m-0 mt-4 text-[18px] max-w-[640px] leading-relaxed">The Here Kitty van is a complete grooming salon on wheels: its own water tank, power, tub, dryer and table. Nothing comes into your house and your cat never leaves your property.</p></div></section>
-      <Steps title="Booking to fluffy, in three steps." steps={[
+      <section className="relative bg-pink-deep pt-14 md:pt-20 pb-28 md:pb-32 border-b-4 border-navy"><div className="wrap"><Kick light>How it works</Kick><h1 className="disp text-cream text-[40px] md:text-[56px] m-0 [text-shadow:4px_4px_0_#0F3A52]">The salon parks outside.</h1><p className="m-0 mt-4 text-[18px] max-w-[640px] leading-relaxed text-cream">The Here Kitty van is a complete grooming salon on wheels: its own water tank, power, tub, dryer and table. Nothing comes into your house and your cat never leaves your property.</p></div></section>
+      <Steps flush title="Booking to fluffy, in three steps." steps={[
         { n: "1", t: "Book online", d: "Choose a package and a day. New clients add a card and a deposit that goes toward the groom. You'll get a text confirming the request." },
         { n: "2", t: "We text your window", d: "Once Amy's route for that day is set, you get a 3-hour arrival window, then another text when she's on the way." },
         { n: "3", t: "The van pulls up", d: "Kitty is in a carrier at the door. Amy carries the carrier to the van, grooms one-on-one, and brings your cat back to you. Typical visit: 1–2 hours depending on package." },
