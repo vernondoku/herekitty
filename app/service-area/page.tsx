@@ -13,7 +13,8 @@ export default function Page() {
         <Peek side delay={1} className="right-[-6px] top-10 w-[150px] h-[84px] hidden md:block" />
         <div className="wrap"><Kick>Service area</Kick><h1 className="disp text-[40px] md:text-[56px] m-0">Where the van goes.</h1><p className="m-0 mt-4 text-[18px] max-w-[640px] leading-relaxed">{cities.length} cities across the Kansas City metro, Missouri and Kansas. Not on the list? Book anyway — the booking page checks your address and tells you right away.</p></div>
       </section>
-      <section className="wrap py-14 md:py-20 grid md:grid-cols-2 gap-10">
+      <section className="relative wrap py-14 md:py-20 pb-24 grid md:grid-cols-2 gap-10 overflow-hidden">
+        <Peek dur={9} delay={1.5} className="left-1/2 -ml-[70px] bottom-0 w-[140px] h-[78px]" label="Here Kitty cat peeking up between the states" />
         {[["Missouri", mo], ["Kansas", ks]].map(([label, list]) => (
           <div key={label as string}>
             <h2 className="disp text-[28px] m-0 mb-4">{label as string}</h2>
@@ -21,7 +22,7 @@ export default function Page() {
           </div>
         ))}
       </section>
-      <section className="wrap pb-14 md:pb-20"><div className="card bg-cream p-6 md:p-8 max-w-[820px]"><h2 className="disp text-[24px] m-0 mb-2">Downtown Kansas City</h2><p className="m-0 text-[16px] leading-relaxed">The van can&rsquo;t park downtown, so downtown clients are welcome at our sister salon, <a href={site.parent.salonUrl} className="font-bold text-pink-dark underline underline-offset-2">Pet Rinse Repeat in North Kansas City</a>, which also grooms cats.</p></div></section>
+      <section className="wrap pt-4 pb-14 md:pb-20"><div className="card bg-cream p-6 md:p-8 max-w-[820px]"><h2 className="disp text-[24px] m-0 mb-2">Downtown Kansas City</h2><p className="m-0 text-[16px] leading-relaxed">The van can&rsquo;t park downtown, so downtown clients are welcome at our sister salon, <a href={site.parent.salonUrl} className="font-bold text-pink-dark underline underline-offset-2">Pet Rinse Repeat in North Kansas City</a>, which also grooms cats.</p></div></section>
       <CTA title="On the route? Book it." blurb="Pick your package and a day; the booking page confirms your address is in the service area." placement="area_final" />
     </>
   );

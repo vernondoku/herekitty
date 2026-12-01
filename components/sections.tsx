@@ -124,9 +124,10 @@ export function Reviews({ title, limit = 3 }: { title: React.ReactNode; limit?: 
     <section className="wrap py-16 md:py-24">
       <Kick>Google reviews · {site.google.rating.toFixed(1)} ★</Kick>
       <h2 className="disp text-[34px] md:text-[46px] m-0 mb-8">{title}</h2>
-      <div className="grid md:grid-cols-3 gap-6">
-        {reviews.slice(0, limit).map((r) => (
-          <figure key={r.name} className="card p-6 m-0 flex flex-col gap-3">
+      <div className="grid md:grid-cols-3 gap-6 pt-14">
+        {reviews.slice(0, limit).map((r, i) => (
+          <figure key={r.name} className="card p-6 m-0 flex flex-col gap-3 relative">
+            {i === 1 && <Peek once delay={0.3} className="right-5 bottom-full w-[120px] h-[68px]" label="Here Kitty cat peeking over a review" />}
             <Stars />
             <blockquote className="m-0 text-[16px] leading-relaxed">&ldquo;{r.text}&rdquo;</blockquote>
             <figcaption className="font-bold text-[14px] mt-auto">{r.name} · Google{r.when && <span className="font-normal text-ink-soft"> · {r.when}</span>}</figcaption>
@@ -143,8 +144,9 @@ export function Policies({ compact }: { compact?: boolean }) {
   const list = compact ? policies.slice(0, 3) : policies;
   return (
     <div className="grid md:grid-cols-2 gap-4">
-      {list.map((p) => (
-        <div key={p.t} className="card bg-cream p-5">
+      {list.map((p, i) => (
+        <div key={p.t} className="card bg-cream p-5 relative overflow-hidden">
+          {i === list.length - 1 && <Peek dur={8} delay={1.7} className="right-3 bottom-0 w-[90px] h-[50px]" label="Here Kitty cat peeking out of a policy card" />}
           <h3 className="disp text-[18px] m-0 mb-1">{p.t}</h3>
           <p className="m-0 text-[15px] leading-relaxed text-ink-soft">{p.d}</p>
         </div>
@@ -160,7 +162,8 @@ export function FAQ({ items, title = "Quick questions" }: { items: { q: string; 
     <section className="wrap py-14 md:py-20">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }} />
       <h2 className="disp text-[34px] md:text-[40px] m-0 mb-6">{title}</h2>
-      <div className="flex flex-col gap-3 max-w-[820px]">
+      <div className="relative flex flex-col gap-3 max-w-[820px] pb-16">
+        <Peek dur={8} delay={2} className="right-6 bottom-0 w-[130px] h-[72px]" label="Here Kitty cat peeking up under the questions" />
         {items.map((i) => (
           <details key={i.q} className="card bg-cream px-5 py-4 group">
             <summary className="font-bold cursor-pointer list-none flex justify-between gap-4 items-center">{i.q}<span aria-hidden="true" className="text-pink-dark text-[22px] group-open:rotate-45 transition-transform">+</span></summary>
@@ -175,7 +178,8 @@ export function FAQ({ items, title = "Quick questions" }: { items: { q: string; 
 /* ---------- orange band CTA ---------- */
 export function CTA({ title, blurb, placement }: { title: React.ReactNode; blurb: string; placement: string }) {
   return (
-    <section className="bg-orange band py-14 md:py-20">
+    <section className="relative bg-orange band py-14 md:py-20 overflow-hidden">
+      <Peek dur={9} delay={1.1} className="right-8 md:right-24 bottom-0 w-[110px] h-[62px]" label="Here Kitty cat peeking up from the bottom edge" />
       <div className="wrap flex flex-col md:flex-row md:items-center justify-between gap-6">
         <div><h2 className="disp text-[32px] md:text-[42px] m-0 mb-2">{title}</h2><p className="m-0 text-[17px] max-w-[560px]">{blurb}</p></div>
         <div className="flex gap-3 flex-wrap shrink-0"><BookButton placement={placement} /><CallButton placement={placement} /></div>

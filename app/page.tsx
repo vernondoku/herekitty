@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { Hero, Strip, Packages, Steps, Reviews, FAQ, CTA, Kick } from "@/components/sections";
 import Img from "@/components/Img";
+import Peek from "@/components/Peek";
 import { site, cities, faqs } from "@/data/site";
 
 export const metadata: Metadata = { alternates: { canonical: "/" } };
@@ -21,7 +22,8 @@ export default function Home() {
         { n: "3", t: "Fluffy and home", d: "One cat, one groomer, start to finish. Card on file, cash tips welcome." },
       ]} />
       <section className="wrap py-16 md:py-24 grid lg:grid-cols-2 gap-10 items-center">
-        <div className="relative">
+        <div className="relative pt-10">
+          <Peek once delay={0.5} className="right-8 top-[-4px] w-[150px] h-[84px]" label="Here Kitty cat peeking over the photo" />
           <Img name="cat-persian-salon" alt="A black-and-white Persian cat lying calmly on a grooming table" className="w-full h-[420px] md:h-[520px] object-cover object-[center_40%] rounded-[28px] border-3 border-navy shadow-[8px_8px_0_#5AC8D7]" sizes="(min-width:1024px) 50vw, 100vw" />
         </div>
         <div>
@@ -33,7 +35,8 @@ export default function Home() {
         </div>
       </section>
       <Reviews title="What the cat parents say." />
-      <section className="bg-cyan band py-14 md:py-20">
+      <section className="relative bg-cyan band py-14 md:py-20">
+        <Peek dur={10} delay={0.8} className="left-8 md:left-[18%] top-[-104px] w-[150px] h-[84px] rotate-180 hidden md:block" label="Here Kitty cat hanging upside down from the band" />
         <div className="wrap grid lg:grid-cols-2 gap-10">
           <div>
             <h2 className="disp text-[32px] md:text-[40px] m-0 mb-3">Where the van goes</h2>

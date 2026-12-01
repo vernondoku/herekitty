@@ -3,11 +3,13 @@ import Link from "next/link";
 import { useState } from "react";
 import { nav, site } from "@/data/site";
 import BookButton from "./BookButton";
+import Peek from "./Peek";
 
 export default function Nav() {
   const [open, setOpen] = useState(false);
   return (
-    <header className="sticky top-0 z-40 bg-cyan border-b-4 border-navy">
+    <header className="sticky top-0 z-40 bg-cyan border-b-4 border-navy relative overflow-hidden">
+      <Peek dur={14} delay={6} className="right-[30%] bottom-0 w-[70px] h-[40px] hidden lg:block" label="Here Kitty cat peeking up from the menu bar" />
       <div className="wrap flex items-center justify-between gap-4 py-2.5">
         <Link href="/" className="flex items-center gap-3 no-underline" aria-label="Here Kitty home">
           <img src="/media/logo-sm.png" alt="" width="52" height="60" className="w-[46px] h-auto md:w-[52px]" />
