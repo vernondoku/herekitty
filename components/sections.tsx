@@ -36,13 +36,13 @@ export function Hero({ kick, title, blurb, placement, video = true }: { kick: st
           <p className="rise d3 m-0 mt-6 font-bold text-cream flex items-center gap-2"><Stars /> {site.google.rating.toFixed(1)} on Google · {site.google.reviewCount} reviews</p>
         </div>
         <div className="flex flex-col">
-          <div className="relative h-[300px] md:h-[420px]">
+          <div className="relative h-[350px] md:h-[470px]">
             <div className="absolute inset-x-0 bottom-0 h-[260px] md:h-[380px] rounded-[28px] border-3 border-navy bg-cyan overflow-hidden">
               {video ? (
                 <video src="/media/van-arrives.mp4" poster="/media/van-arrives-poster.webp" autoPlay muted loop playsInline preload="metadata" aria-label="The Here Kitty van pulling up" className="block w-full h-full object-cover" />
               ) : null}
             </div>
-            <Peek delay={0.6} once className="left-6 md:left-10 top-[-8px] md:top-[-14px] w-[150px] h-[84px] md:w-[210px] md:h-[118px]" label="Here Kitty cat peeking over the video" />
+            <Peek delay={0.6} once className="left-6 md:left-10 bottom-[259px] md:bottom-[379px] w-[150px] h-[84px] md:w-[210px] md:h-[118px]" label="Here Kitty cat peeking over the video" />
           </div>
           
         </div>
