@@ -21,9 +21,9 @@ export default function Home() {
         { n: "2", t: "The van pulls up", d: "Have kitty in a carrier at the door. It's a 20-foot walk to the van, and your cat never sees another animal." },
         { n: "3", t: "Fluffy and home", d: "One cat, one groomer, start to finish. Card on file, cash tips welcome." },
       ]} />
-      <section className="wrap py-16 md:py-24 grid lg:grid-cols-2 gap-10 items-center">
+      <section className="wrap pt-24 pb-16 md:pt-28 md:pb-24 grid lg:grid-cols-2 gap-10 items-center">
         <div className="relative pt-10">
-          <Peek once delay={0.5} className="right-8 top-[-4px] w-[150px] h-[84px]" label="Here Kitty cat peeking over the photo" />
+          <Peek once delay={0.5} className="right-8 top-[-44px] w-[150px] h-[84px] z-0" label="Here Kitty cat peeking from behind the photo" />
           <Img name="cat-persian-salon" alt="A black-and-white Persian cat lying calmly on a grooming table" className="w-full h-[420px] md:h-[520px] object-cover object-[center_40%] rounded-[28px] border-3 border-navy shadow-[8px_8px_0_#5AC8D7]" sizes="(min-width:1024px) 50vw, 100vw" />
         </div>
         <div>
