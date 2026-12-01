@@ -45,7 +45,7 @@ export function Hero({ kick, title, blurb, placement, video = true }: { kick: st
           </PeekButtons></div>
           <p className="rise d3 m-0 mt-6 font-bold text-cream flex items-center gap-2"><Stars /> {site.google.rating.toFixed(1)} on Google · {site.google.reviewCount} reviews</p>
         </div>
-        <div className="flex flex-col">
+        <div className="flex flex-col pb-8 md:pb-10 lg:pb-14">
           <div className="relative h-[350px] md:h-[470px]">
             <div className="absolute inset-x-0 bottom-0 h-[260px] md:h-[380px] rounded-[28px] border-3 border-navy bg-cyan overflow-hidden">
               {video ? (
