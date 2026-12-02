@@ -1,0 +1,52 @@
+{
+  "redirects": [
+    { "source": "/about-us", "destination": "/about/", "permanent": true },
+    { "source": "/about-us/", "destination": "/about/", "permanent": true },
+    { "source": "/our-story", "destination": "/about/", "permanent": true },
+    { "source": "/our-story/", "destination": "/about/", "permanent": true },
+    { "source": "/reviews", "destination": "/", "permanent": true },
+    { "source": "/reviews/", "destination": "/", "permanent": true },
+    { "source": "/testimonials", "destination": "/", "permanent": true },
+    { "source": "/testimonials/", "destination": "/", "permanent": true },
+    { "source": "/contact", "destination": "/book/", "permanent": true },
+    { "source": "/contact/", "destination": "/book/", "permanent": true },
+    { "source": "/contact-us", "destination": "/book/", "permanent": true },
+    { "source": "/contact-us/", "destination": "/book/", "permanent": true },
+    { "source": "/book-now", "destination": "/book/", "permanent": true },
+    { "source": "/book-now/", "destination": "/book/", "permanent": true },
+    { "source": "/booking", "destination": "/book/", "permanent": true },
+    { "source": "/booking/", "destination": "/book/", "permanent": true },
+    { "source": "/pricing", "destination": "/services/", "permanent": true },
+    { "source": "/pricing/", "destination": "/services/", "permanent": true },
+    { "source": "/packages", "destination": "/services/", "permanent": true },
+    { "source": "/packages/", "destination": "/services/", "permanent": true },
+    { "source": "/cat-grooming", "destination": "/services/", "permanent": true },
+    { "source": "/cat-grooming/", "destination": "/services/", "permanent": true },
+    { "source": "/mobile-cat-grooming", "destination": "/services/", "permanent": true },
+    { "source": "/mobile-cat-grooming/", "destination": "/services/", "permanent": true },
+    { "source": "/faqs", "destination": "/faq/", "permanent": true },
+    { "source": "/faqs/", "destination": "/faq/", "permanent": true },
+    { "source": "/areas-we-serve", "destination": "/service-area/", "permanent": true },
+    { "source": "/areas-we-serve/", "destination": "/service-area/", "permanent": true },
+    { "source": "/service-areas", "destination": "/service-area/", "permanent": true },
+    { "source": "/service-areas/", "destination": "/service-area/", "permanent": true },
+    { "source": "/blog", "destination": "/", "permanent": true },
+    { "source": "/blog/", "destination": "/", "permanent": true },
+    { "source": "/gallery", "destination": "/about/", "permanent": true },
+    { "source": "/gallery/", "destination": "/about/", "permanent": true },
+    { "source": "/privacy-policy", "destination": "/privacy/", "permanent": true },
+    { "source": "/privacy-policy/", "destination": "/privacy/", "permanent": true },
+    { "source": "/feed", "destination": "/", "permanent": true },
+    { "source": "/feed/", "destination": "/", "permanent": true }
+  ],
+  "headers": [
+    {
+      "source": "/media/(.*)",
+      "headers": [{ "key": "Cache-Control", "value": "public, max-age=31536000, immutable" }]
+    },
+    {
+      "source": "/fonts/(.*)",
+      "headers": [{ "key": "Cache-Control", "value": "public, max-age=31536000, immutable" }]
+    }
+  ]
+}
