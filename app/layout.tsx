@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import "./globals.css";
 import Nav from "@/components/Nav";
 import Footer from "@/components/Footer";
+import GiftCardBanner from "@/components/GiftCardBanner";
 import Attribution from "@/components/Attribution";
 import { site, cities } from "@/data/site";
 
@@ -51,6 +52,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
       <body>
         {GTM && <noscript><iframe src={`https://www.googletagmanager.com/ns.html?id=${GTM}`} height="0" width="0" style={{ display: "none", visibility: "hidden" }} /></noscript>}
         <Attribution />
+        <GiftCardBanner />
         <Nav />
         <main>{children}</main>
         <Footer />
