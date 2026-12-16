@@ -52,7 +52,7 @@ export default function Home() {
         </div>
       </section>
       <FAQ items={faqs.filter((f) => !f.a.startsWith("TODO")).slice(0, 4)} />
-      <CTA title="Ready when your cat is." blurb={`Book online in two minutes, or call ${site.phone}. New clients hold their spot with a deposit that goes toward the groom.`} placement="home_final" />
+      <CTA title="Ready when your cat is." blurb={`Book online in two minutes, or call ${site.phone}. A non-refundable deposit is required to hold your spot; it goes toward the groom.`} placement="home_final" />
     </>
   );
 }

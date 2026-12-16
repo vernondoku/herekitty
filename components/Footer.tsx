@@ -9,7 +9,7 @@ export default function Footer() {
       <Peek kind="logo" once delay={0.3} className="right-4 md:right-16 bottom-0 w-[200px] h-[120px] md:w-[300px] md:h-[175px]" label="Here Kitty logo peeking from the footer" />
       <div className="wrap pt-16 pb-36 md:py-20 relative">
         <h2 className="disp text-cream text-[40px] md:text-[54px] m-0 mb-3">Here, kitty kitty.</h2>
-        <p className="m-0 mb-6 text-[17px] max-w-[560px] leading-relaxed text-cyan-soft">Book online and we&rsquo;ll text your arrival window. New clients hold their spot with a deposit that goes toward the groom.</p>
+        <p className="m-0 mb-6 text-[17px] max-w-[560px] leading-relaxed text-cyan-soft">Book online and we&rsquo;ll text your arrival window. A non-refundable deposit is required to hold your spot; it goes toward the groom.</p>
         <BookButton placement="footer" variant="navy" />
         <div className="grid sm:grid-cols-3 gap-8 mt-14 text-[14px] text-cyan-soft">
           <div>

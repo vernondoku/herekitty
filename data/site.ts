@@ -62,8 +62,8 @@ export const policies = [
   { t: "Travel fee if we can't groom", d: "If a groom can't be completed — a cat who won't tolerate it, or no carrier — a $50 travel fee applies." },
   { t: "Arrival window", d: "You pick a day online. We text a 3-hour arrival window once the route is set, and again when we're on the way." },
   { t: "Parking", d: "We need a flat driveway or legal street parking for the van. Downtown KC is not serviced by the van because of parking restrictions." },
-  { t: "Deposit", d: "New clients hold their spot with a deposit that goes toward the groom. Card on file; cash tips welcome." },
-  { t: "Cancellations", d: "Cancel or reschedule more than 24 hours ahead at no charge. Inside 24 hours, a late-cancellation fee of up to 100% of the groom may apply." },
+  { t: "Deposit", d: "A deposit is required to book and is non-refundable. It holds your spot and goes toward the groom. Card on file; cash tips welcome." },
+  { t: "Cancellations", d: "Reschedule more than 24 hours ahead and your deposit carries over. Inside 24 hours, a late-cancellation fee of up to 100% of the groom may apply. Deposits are non-refundable." },
 ];
 
 export type City = { slug: string; name: string; state: "MO" | "KS" };
@@ -119,5 +119,6 @@ export const faqs = [
   { q: "My cat hates being handled. Can you still groom them?", a: "Often, yes — a quiet van with one calm person is a very different experience from a shop. Not every cat tolerates every service, so Amy will tell you honestly what's possible. If a groom can't be completed, a $50 travel fee applies instead of the package price." },
   { q: "Do you groom dogs too?", a: "Not in the Here Kitty van. Dogs are groomed by Pet Rinse Repeat, our sister service, in their own vans and salon." },
   { q: "Can I bring my cat to a salon instead?", a: "Yes. The Pet Rinse Repeat salon in North Kansas City also grooms cats, with its own menu and prices." },
-  { q: "How do I pay?", a: "Card on file through online booking. New clients pay a deposit to hold the spot; the balance is charged after the groom. Cash tips are welcome." },
+  { q: "How do I pay?", a: "Card on file through online booking. A non-refundable deposit is required to hold the spot; the balance is charged after the groom. Cash tips are welcome." },
+  { q: "Do I need a deposit, and is it refundable?", a: "Yes, and no. A deposit is required to book every appointment and is non-refundable. It holds your spot and is applied to the cost of the groom. Reschedule more than 24 hours ahead and it carries over." },
 ];
