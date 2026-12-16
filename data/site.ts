@@ -113,8 +113,8 @@ export const reviews = [
 
 export const faqs = [
   { q: "Where does the grooming happen?", a: "Inside the van, parked at your home. It has its own water, power, tub, and table. Nothing is set up in your house and your cat never leaves your property." },
-  { q: "Do I need to be home?", a: "TODO(Amy): confirm." },
-  { q: "Does my cat need vaccinations?", a: "TODO(Amy): confirm." },
+  { q: "Do I need to be home?", a: "For the start and the end, yes. We need you to hand your cat to us and take them back when we're done, and we text your arrival window so you're not waiting around. Once your cat is in the van you're welcome to step out; we'll text when we're wrapping up." },
+  { q: "Does my cat need vaccinations?", a: "We ask that your cat be current on rabies, as required in Missouri and Kansas. That includes indoor-only cats. Nothing to bring; just have the date handy if we ask. If your cat has never been vaccinated or is overdue, call us first. We can usually still help, but we'd rather know ahead of time." },
   { q: "How often should my cat be groomed?", a: "Most long-haired cats do well every 4–6 weeks; short coats every 6–8. Amy will suggest a schedule after the first visit based on your cat's coat." },
   { q: "My cat hates being handled. Can you still groom them?", a: "Often, yes — a quiet van with one calm person is a very different experience from a shop. Not every cat tolerates every service, so Amy will tell you honestly what's possible. If a groom can't be completed, a $50 travel fee applies instead of the package price." },
   { q: "Do you groom dogs too?", a: "Not in the Here Kitty van. Dogs are groomed by Pet Rinse Repeat, our sister service, in their own vans and salon." },
