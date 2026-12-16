@@ -26,6 +26,7 @@ const business = {
   description: site.description,
   url: site.url,
   telephone: site.phoneHref.replace("tel:", ""),
+  sameAs: Object.values(site.social),
   email: site.email,
   image: `${site.url}/media/og.jpg`,
   logo: `${site.url}/media/logo.png`,

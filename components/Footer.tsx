@@ -25,6 +25,7 @@ export default function Footer() {
           <div className="flex flex-col gap-1">
             <a href={site.phoneHref} className="text-cream no-underline hover:text-orange">{site.phone}</a>
             <a href={`mailto:${site.email}`} className="text-cream no-underline hover:text-orange">{site.email}</a>
+            {site.social.facebook && <a href={site.social.facebook} target="_blank" rel="noopener" className="text-cream no-underline hover:text-orange">Facebook</a>}
             <a href={site.google.url} className="text-cream no-underline hover:text-orange">{site.google.rating.toFixed(1)} ★ on Google · {site.google.reviewCount} reviews</a>
             <p className="m-0 mt-2">Dogs? See <a href={site.parent.url} className="text-orange underline underline-offset-2">{site.parent.name}</a>, our sister service.</p>
           </div>

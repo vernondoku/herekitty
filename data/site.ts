@@ -13,8 +13,7 @@ export const site = {
   tagline: "Cat grooming in your driveway.",
   description:
     "Cat-only mobile grooming across the Kansas City metro. The van is the salon: Amy parks at your home and grooms your cat one-on-one. Flat-rate packages, online booking.",
-  // TODO(Vern): confirm which number is Here Kitty's. The old site showed three different ones.
-  phone: "(816) 606-4951",
+  phone: "(816) 606-4951", // confirmed by Vern Dec 15, 2026
   phoneHref: "tel:+18166064951",
   email: "heykittykc@gmail.com", // TODO(Vern): confirm this inbox is live
   booking: "https://booking.moego.pet/ol/HereKittyMobileGrooming/landing",
@@ -22,7 +21,7 @@ export const site = {
   hours: "Sunday–Wednesday, 9:00 AM–5:30 PM",
   hoursSchema: ["Su-We 09:00-17:30"],
   social: {
-    // TODO(Vern): real profile URLs — the old site linked to bare facebook.com / instagram.com
+    facebook: "https://www.facebook.com/profile.php?id=61597358392706",
   } as Record<string, string>,
   parent: { name: "Pet Rinse Repeat", url: "https://petrinserepeat.com", salonUrl: "https://petrinserepeat.com/salon-grooming/" },
   groomer: "Amy Ramatowski",
