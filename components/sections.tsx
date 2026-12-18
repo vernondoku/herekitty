@@ -193,7 +193,7 @@ export function Gallery({ title = <>Cats we&rsquo;ve made fluffy.</>, blurb = "R
   const list = limit ? gallery.slice(0, limit) : gallery;
   return (
     <section className="relative wrap py-16 md:py-24">
-      <Peek side delay={2.2} className="left-[-6px] top-[180px] w-[150px] h-[84px] hidden md:block" label="Here Kitty cat peeking in from the side" />
+      <Peek side delay={2.2} className="right-[-6px] top-[120px] w-[150px] h-[84px] hidden lg:block" label="Here Kitty cat peeking in from the side" />
       <Kick>Our work</Kick>
       <h2 className="disp text-[34px] md:text-[46px] m-0 mb-3">{title}</h2>
       {blurb && <p className="m-0 mb-9 max-w-[640px] text-[18px] leading-relaxed">{blurb}</p>}
