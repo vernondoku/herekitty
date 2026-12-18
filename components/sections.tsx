@@ -197,10 +197,10 @@ export function Gallery({ title = <>Cats we&rsquo;ve made fluffy.</>, blurb = "R
       <Kick>Our work</Kick>
       <h2 className="disp text-[34px] md:text-[46px] m-0 mb-3">{title}</h2>
       {blurb && <p className="m-0 mb-9 max-w-[640px] text-[18px] leading-relaxed">{blurb}</p>}
-      <div className="columns-2 md:columns-3 lg:columns-4 gap-4 [column-fill:_balance]">
+      <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4">
         {list.map((g, i) => (
-          <div key={g.name} className="mb-4 break-inside-avoid overflow-hidden rounded-[20px] border-3 border-navy shadow-[5px_5px_0_#5AC8D7]">
-            <Img name={g.name} alt={g.alt} sizes="(min-width:1024px) 25vw, (min-width:640px) 33vw, 50vw" priority={i < 2} className="block w-full h-auto" />
+          <div key={g.name} className="aspect-[4/5] overflow-hidden rounded-[20px] border-3 border-navy shadow-[5px_5px_0_#5AC8D7]">
+            <Img name={g.name} alt={g.alt} sizes="(min-width:1024px) 25vw, (min-width:640px) 33vw, 50vw" priority={i < 4} className="block w-full h-full object-cover" />
           </div>
         ))}
       </div>
