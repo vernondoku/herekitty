@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { Hero, Strip, Packages, Steps, Reviews, FAQ, CTA, Kick } from "@/components/sections";
+import { Hero, Strip, Packages, Steps, Reviews, FAQ, CTA, Kick, Gallery } from "@/components/sections";
 import Img from "@/components/Img";
 import Peek from "@/components/Peek";
 import { site, cities, faqs } from "@/data/site";
@@ -34,6 +34,7 @@ export default function Home() {
           <Link href="/about/" className="btn btn-cream">Meet Amy</Link>
         </div>
       </section>
+      <Gallery />
       <Reviews title="What the cat parents say." />
       <section className="relative bg-cyan band py-14 md:py-20">
         <Peek dur={10} delay={0.8} className="left-8 md:left-[18%] top-[-104px] w-[150px] h-[84px] rotate-180 hidden md:block" label="Here Kitty cat hanging upside down from the band" />
