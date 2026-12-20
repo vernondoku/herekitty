@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { Hero, Strip, Packages, Steps, Reviews, FAQ, CTA, Kick, Gallery } from "@/components/sections";
+import CatEstimator from "@/components/CatEstimator";
 import Img from "@/components/Img";
 import Peek from "@/components/Peek";
 import { site, cities, faqs } from "@/data/site";
@@ -15,7 +16,14 @@ export default function Home() {
         title={<>Cat grooming<br />in your driveway.</>}
         blurb="There's no shop to drive to. The Here Kitty van is the salon: it parks at your home, Amy grooms your cat inside it one-on-one, and you're 20 feet away the whole time." />
       <Strip items={["The van is the salon — no shop, no drop-off", "Cats only — never a dog in the van", "We park in your driveway", "Kansas City metro, both sides of the state line"]} />
-      <Packages placement="home_packages" limit={3} title={<>Pick the purr.</>} blurb="Flat prices, no hourly surprises. Every package includes a mani/pedi and ear cleaning." />
+      <section className="relative wrap py-16 md:py-24">
+        <Peek side delay={2.4} className="right-[-6px] top-[120px] w-[150px] h-[84px] hidden lg:block" label="Here Kitty cat peeking in from the side" />
+        <Kick>Pick the purr</Kick>
+        <h2 className="disp text-[34px] md:text-[46px] m-0 mb-3">What will your cat&rsquo;s groom cost?</h2>
+        <p className="m-0 mb-9 max-w-[620px] text-[18px] leading-relaxed">Flat prices, no hourly surprises. Pick what your cat needs and see the exact price &mdash; every package includes a mani/pedi and ear cleaning.</p>
+        <CatEstimator placement="home_estimator" />
+        <div className="mt-7"><Link href="/services/" className="btn btn-cream">See all 7 packages &amp; policies</Link></div>
+      </section>
       <Steps title="Three steps, zero car rides." blurb="Your cat never leaves home. The van carries its own water, power, tub and table, so nothing is set up in your house." steps={[
         { n: "1", t: "Book online", d: "Pick a package and a day. We text you a 3-hour arrival window once Amy's route is set." },
         { n: "2", t: "The van pulls up", d: "Have kitty in a carrier at the door. It's a 20-foot walk to the van, and your cat never sees another animal." },
